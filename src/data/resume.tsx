@@ -5,43 +5,55 @@ export const DATA = {
   name: "Chonghan Wang",
   initials: "CW",
   url: "https://chonghanwang.com",
-  location: "Davis, CA",
-  locationLink: "https://maps.app.goo.gl/nrH23PosNWN6RR677",
+  location: "Milpitas, CA",
+  locationLink: "https://maps.app.goo.gl/8dGyBqRxSPBM1uEt5",
   description: `
-    Software Engineer who enjoys building reliable systems, clean workflows,
-    and products that actually solve problems. I work across full-stack
-    applications, backend automation, and AI-driven pipelines—using Docker,
-    Linux, and multi-language tooling to create reproducible, well-designed
-    experiences. I like turning complex ideas into clear, maintainable
-    systems that teams can easily build on.
+    Lead Fullstack Developer at Apple, building enterprise workflow systems and
+    agentic AI. I take LLM agents from prototype to production—multi-step
+    LangGraph workflows, retrieval pipelines, and the latency budgets, alerting,
+    and CI/CD that make them survive real traffic. I like turning ambiguous
+    problems into systems a team can actually build on.
   `,
   summary: [
-    "Engineer with experience across scalable backend systems, containerized",
-    "development environments, and AI/LLM orchestration pipelines. I design",
-    "reproducible workflows, automate multi-process data pipelines, and build",
-    "full-stack applications that integrate Python, TypeScript, and C/C++",
-    "ecosystems. My work spans Chrome Extensions, RAG-based story platforms,",
-    "AWS and BigQuery analytics, and deterministic testing suites—supported",
-    "by strong documentation, automation, and cross-team collaboration.",
+    "Full-stack engineer and technical lead who ships multi-step LLM agents to",
+    "production and keeps them running. I currently lead full-stack development",
+    "of an internal enterprise workflow platform at Apple (Node.js, Vue 3), and",
+    "built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
+    "My work spans agent orchestration, RAG and vector retrieval, backend APIs",
+    "in Python and Node, and the reliability layer most AI demos skip—request",
+    "budgets, failure-mode analysis, alerting on silent model failures, and",
+    "health-gated deployment.",
   ].join(" "),
   avatarUrl: "/me.jpg",
   skills: [
+    "LangGraph",
+    "LangChain",
+    "LangSmith",
+    "OpenAI API",
+    "RAG",
+    "Vector Stores",
+    "Agent Orchestration",
+    "LLM Evaluation",
     "Python",
-    "JavaScript",
     "TypeScript",
+    "JavaScript",
     "C/C++",
     "Bash",
     "Go",
     "Rust",
+    "Node.js",
+    "Vue 3",
     "React",
     "Next.js",
-    "Node.js",
+    "Flask",
     "Express.js",
     "Docker",
+    "GCP",
     "AWS",
     "MySQL",
     "PostgreSQL",
     "MongoDB",
+    "Firebase",
     "CI/CD",
     "Linux/Unix",
   ],
@@ -50,7 +62,7 @@ export const DATA = {
     { href: "/chat", icon: MessageCircle, label: "Chat" },
   ],
   contact: {
-    email: "cwang942@usc.edu",
+    email: "chonghanvincentwang@gmail.com",
     tel: "+1-530-723-3675",
     social: {
       GitHub: {
@@ -76,23 +88,49 @@ export const DATA = {
 
   work: [
     {
+      company: "Apple",
+      href: "https://www.apple.com/",
+      badges: [],
+      location: "Sunnyvale, CA",
+      title: "Lead Fullstack Developer",
+      logoUrl: "/apple.png",
+      start: "Jan 2026",
+      end: "Present",
+      description: [
+        "Lead full-stack development of an internal enterprise workflow platform",
+        "on Node.js services with a Vue 3 frontend, covering structured",
+        "submissions, storage, editing, and process monitoring. Built responsive",
+        "multi-field form flows that keep conditional fields, validation, and",
+        "submission state consistent as a request moves through review. Maintain",
+        "the admin configuration database and deliver Retool admin and scheduling",
+        "pages so managers can make routine changes without engineering",
+        "involvement.",
+        "Partnered with the Tech Lead to design and roll out the engineering",
+        "team's Claude Code agentic development workflow, and remediate security",
+        "findings using internal tooling."
+      ].join(" "),
+    },
+    {
       company: "Better Buy",
       href: "https://www.addbetterbuy.com/",
-      badges: [],
+      badges: ["Part-time"],
       location: "Los Angeles, CA",
-      title: "Software Engineer",
+      title: "Software Engineer — Agentic AI Systems",
       logoUrl: "/better_buy.png",
       start: "Feb 2024",
       end: "Present",
       description: [
-        "Built a full-stack Chrome Extension ecosystem supported by a",
-        "containerized backend, reproducible workflows, and automated data",
-        "pipelines. Designed deterministic testing, SQLAlchemy-based schema",
-        "versioning, and Linux/Bash-driven developer workflows to ensure",
-        "consistency across environments. Integrated BigQuery analytics with",
-        "LangGraph and LangSmith to generate persona insights and guide product",
-        "decisions. Delivered a reliable, well-documented system used for",
-        "behavior analysis, debugging, and iterative UX improvements."
+        "Built and own a 20-node LangGraph agent that scrapes a product page,",
+        "cleans it through four preprocessing stages, fans out to six parallel",
+        "LLM analysis nodes, and aggregates them into a five-dimension product",
+        "grade served to a Chrome extension. Designed conditional routing with a",
+        "Perplexity web-search fallback for pages blocked by captchas or",
+        "Cloudflare, and a two-stage DOM compression strategy that recovers",
+        "product facts buried deep in retail markup. Bounded runaway latency with",
+        "tiered per-call ceilings and a wall-clock budget per grade, made silent",
+        "model-provider failures alertable after an outage that failed every grade",
+        "for three days, and built the GitHub Actions pipeline that deploys both",
+        "environments behind a health check."
       ].join(" "),
     },
     {
@@ -100,20 +138,21 @@ export const DATA = {
       href: "https://www.storioai.com/",
       badges: [],
       location: "San Mateo, CA",
-      title: "Software Engineer",
+      title: "Software Engineer — Applied AI / LLM Platform",
       logoUrl: "/storio_logo.png",
       start: "May 2025",
       end: "Nov 2025",
       description: [
-        "Developed an AI-powered story management and SEO automation platform",
-        "combining RAG pipelines, LangGraph orchestration, and dynamic content",
-        "generation. Enhanced the Next.js/React frontend while building backend",
-        "workflows that analyze narrative patterns, ensure character consistency,",
-        "and generate structured creative outputs. Integrated Google Trends and",
-        "Perplexity APIs to produce adaptive SEO layouts, containerized with",
-        "Docker for reproducibility. Strengthened CI/CD reliability and authored",
-        "clear documentation for system architecture, data flows, and deployment",
-        "procedures."
+        "Designed and shipped an AI story-branching system on LangGraph that",
+        "retrieves prior storylines, builds a summary knowledge base, generates",
+        "candidate branch ideas, validates them for continuity, and expands the",
+        "chosen branch into full narrative. Built retrieval pipelines over SERP",
+        "API, OpenAI embeddings, and a vector store to extract trending keywords",
+        "and feed structured data into automated SEO page generation. Applied",
+        "LangSmith evaluation chains to score narrative coherence and character",
+        "consistency, and rebuilt core UI/UX with Next.js tab-switching over a",
+        "Firebase NoSQL backend. Real-time creator notifications raised",
+        "user-to-creator interaction rates by an estimated 35%."
       ].join(" "),
     },
     {
@@ -163,19 +202,22 @@ export const DATA = {
       dates: "May 2025 - Nov 2025",
       active: true,
       description: [
-        "Built a reproducible, Docker-based Chrome Extension platform with automated",
-        "data pipelines, deterministic testing, and BigQuery + LangGraph analytics",
-        "for user-behavior insights and persona generation."
+        "An AI story-branching and SEO automation platform. A LangGraph agent",
+        "retrieves prior storylines, generates and validates branch ideas, and",
+        "expands them into full narrative, while retrieval pipelines over SERP API,",
+        "embeddings, and a vector store drive trend-aligned page generation."
       ].join(" "),
       technologies: [
+        "LangGraph",
+        "LangSmith",
+        "OpenAI",
+        "Vector Store",
         "Next.js",
         "React",
         "TypeScript",
+        "Firebase",
         "Python",
         "Docker",
-        "Jenkins",
-        "GitHub Actions",
-        "AWS",
       ],
       links: [
         {
@@ -193,19 +235,22 @@ export const DATA = {
       dates: "Feb 2024 - Present",
       active: true,
       description: [
-        "An AI-powered story and SEO automation system using RAG, LangGraph,",
-        "and dynamic data pipelines, enhancing the Next.js frontend and enabling adaptive,",
-        "trend-driven content generation."
+        "A Chrome extension that grades any product page across health,",
+        "sustainability, ethics, durability, and pricing. A 20-node LangGraph",
+        "agent scrapes the page, cleans it through staged preprocessing, and fans",
+        "out to parallel LLM analysis nodes, with a web-search fallback for blocked",
+        "pages and a wall-clock budget on every grade."
       ].join(" "),
       technologies: [
-        "Chrome Extension",
+        "LangGraph",
         "Python",
-        "JavaScript",
-        "Docker",
+        "Flask",
+        "Chrome Extension",
+        "React",
         "MySQL",
         "SQLAlchemy",
-        "Crawl4AI",
-        "Linux/Bash",
+        "GCP",
+        "GitHub Actions",
       ],
       links: [
         {
