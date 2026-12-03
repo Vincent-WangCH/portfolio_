@@ -8,21 +8,13 @@ export const DATA = {
   location: "Milpitas, CA",
   locationLink: "https://maps.app.goo.gl/8dGyBqRxSPBM1uEt5",
   description: `
-    Lead Fullstack Developer at Apple, building enterprise workflow systems and
-    agentic AI. I take LLM agents from prototype to production—multi-step
-    LangGraph workflows, retrieval pipelines, and the latency budgets, alerting,
-    and CI/CD that make them survive real traffic. I like turning ambiguous
-    problems into systems a team can actually build on.
+    Software engineer building backend workflows and production AI applications.
+    My work spans workflow automation, API reliability, and multi-step LLM systems.
   `,
   summary: [
-    "Full-stack engineer and technical lead who ships multi-step LLM agents to",
-    "production and keeps them running. I currently lead full-stack development",
-    "of an internal enterprise workflow platform at Apple (Node.js, Vue 3), and",
-    "built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
-    "My work spans agent orchestration, RAG and vector retrieval, backend APIs",
-    "in Python and Node, and the reliability layer most AI demos skip—request",
-    "budgets, failure-mode analysis, alerting on silent model failures, and",
-    "health-gated deployment.",
+    "At INSPYR Solutions, I work on backend automation and reliability for an Apple client assignment.",
+    "I also built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
+    "My work spans Python and Node.js APIs, agent orchestration, and retrieval pipelines."
   ].join(" "),
   avatarUrl: "/me.jpg",
   skills: [
@@ -88,26 +80,18 @@ export const DATA = {
 
   work: [
     {
-      company: "Apple",
-      href: "https://www.apple.com/",
-      badges: [],
+      company: "INSPYR Solutions",
+      href: "https://www.inspyrsolutions.com/",
+      badges: ["Apple client assignment"],
       location: "Sunnyvale, CA",
-      title: "Lead Fullstack Developer",
-      logoUrl: "/apple.png",
-      start: "Jan 2026",
+      title: "Software Engineer",
+      logoUrl: "",
+      start: "2026",
       end: "Present",
       description: [
-        "Lead full-stack development of an internal enterprise workflow platform",
-        "on Node.js services with a Vue 3 frontend, covering structured",
-        "submissions, storage, editing, and process monitoring. Built responsive",
-        "multi-field form flows that keep conditional fields, validation, and",
-        "submission state consistent as a request moves through review. Maintain",
-        "the admin configuration database and deliver Retool admin and scheduling",
-        "pages so managers can make routine changes without engineering",
-        "involvement.",
-        "Partnered with the Tech Lead to design and roll out the engineering",
-        "team's Claude Code agentic development workflow, and remediate security",
-        "findings using internal tooling."
+        "Built backend workflows for an Apple client assignment through INSPYR Solutions.",
+        "Worked on automated request routing, data synchronization, and search and reporting.",
+        "Added test and CI checks that help catch unintended network calls and API documentation drift."
       ].join(" "),
     },
     {
