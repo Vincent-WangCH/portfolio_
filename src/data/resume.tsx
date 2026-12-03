@@ -134,7 +134,7 @@ export const DATA = {
       ].join(" "),
     },
     {
-      company: "HeartyByte Inc",
+      company: "Heartbyte Inc (Storio)",
       href: "https://www.storioai.com/",
       badges: [],
       location: "San Mateo, CA",
