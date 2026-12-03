@@ -84,7 +84,7 @@ export const DATA = {
       href: "https://www.inspyrsolutions.com/",
       badges: ["Apple client assignment"],
       location: "Sunnyvale, CA",
-      title: "Software Engineer",
+      title: "Lead Full Stack Developer",
       logoUrl: "",
       start: "2026",
       end: "Present",
