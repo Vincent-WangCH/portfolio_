@@ -117,7 +117,7 @@ export const DATA = {
       location: "Los Angeles, CA",
       title: "Software Engineer — Agentic AI Systems",
       logoUrl: "/better_buy.png",
-      start: "Feb 2024",
+      start: "2025",
       end: "Present",
       description: [
         "Built and own a 20-node LangGraph agent that scrapes a product page,",
@@ -134,7 +134,7 @@ export const DATA = {
       ].join(" "),
     },
     {
-      company: "HeartyByte Inc",
+      company: "Heartbyte Inc (Storio)",
       href: "https://www.storioai.com/",
       badges: [],
       location: "San Mateo, CA",
@@ -162,8 +162,8 @@ export const DATA = {
       location: "Sacramento, CA",
       title: "Software Engineer",
       logoUrl: "/EnerliteConsulting.png",
-      start: "Feb 2022",
-      end: "Feb 2024",
+      start: "2023",
+      end: "2024",
       description: `
         Developed a multi-process AWS pipeline for energy modeling and
         optimization, focusing on reproducibility, scalability, and deterministic
@@ -232,7 +232,7 @@ export const DATA = {
     {
       title: "Better Buy",
       href: "https://www.addbetterbuy.com/",
-      dates: "Feb 2024 - Present",
+      dates: "2025 - Present",
       active: true,
       description: [
         "A Chrome extension that grades any product page across health,",
@@ -265,7 +265,7 @@ export const DATA = {
     {
       title: "ENERtune",
       href: "https://www.enerlite-consulting.com/enertune",
-      dates: "Feb 2022 - Feb 2024",
+      dates: "2023 - 2024",
       active: true,
       description: [
         "A multi-process AWS modeling pipeline with reproducible workflows,",
