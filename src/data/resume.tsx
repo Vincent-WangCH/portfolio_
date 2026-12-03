@@ -12,7 +12,7 @@ export const DATA = {
     My work spans workflow automation, API reliability, and multi-step LLM systems.
   `,
   summary: [
-    "At INSPYR Solutions, I work on backend automation and reliability for an Apple client assignment.",
+    "I build backend workflows and reliability tooling for the Apple TV team through INSPYR Solutions.",
     "I also built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
     "My work spans Python and Node.js APIs, agent orchestration, and retrieval pipelines."
   ].join(" "),
@@ -80,18 +80,18 @@ export const DATA = {
 
   work: [
     {
-      company: "INSPYR Solutions",
-      href: "https://www.inspyrsolutions.com/",
-      badges: ["Apple client assignment"],
+      company: "Apple TV",
+      href: "https://www.apple.com/apple-tv/",
+      badges: ["Contract via INSPYR Solutions"],
       location: "Sunnyvale, CA",
       title: "Lead Full Stack Developer",
-      logoUrl: "",
+      logoUrl: "/apple.png",
       start: "2026",
       end: "Present",
       description: [
-        "Built backend workflows for an Apple client assignment through INSPYR Solutions.",
-        "Worked on automated request routing, data synchronization, and search and reporting.",
-        "Added test and CI checks that help catch unintended network calls and API documentation drift."
+        "Embedded with the Apple TV team through INSPYR Solutions, building internal software for request routing, data synchronization, search, and reporting.",
+        "I automated request assignment and added validation and previews so operators could review data changes before applying them.",
+        "I also strengthened backend reliability with isolated unit tests, CI lint rules, and checks that surface differences between API routes and their documentation."
       ].join(" "),
     },
     {
