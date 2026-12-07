@@ -8,21 +8,13 @@ export const DATA = {
   location: "Milpitas, CA",
   locationLink: "https://maps.app.goo.gl/8dGyBqRxSPBM1uEt5",
   description: `
-    Lead Fullstack Developer at Apple, building enterprise workflow systems and
-    agentic AI. I take LLM agents from prototype to production—multi-step
-    LangGraph workflows, retrieval pipelines, and the latency budgets, alerting,
-    and CI/CD that make them survive real traffic. I like turning ambiguous
-    problems into systems a team can actually build on.
+    Software engineer building backend workflows and production AI applications.
+    My work spans workflow automation, API reliability, and multi-step LLM systems.
   `,
   summary: [
-    "Full-stack engineer and technical lead who ships multi-step LLM agents to",
-    "production and keeps them running. I currently lead full-stack development",
-    "of an internal enterprise workflow platform at Apple (Node.js, Vue 3), and",
-    "built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
-    "My work spans agent orchestration, RAG and vector retrieval, backend APIs",
-    "in Python and Node, and the reliability layer most AI demos skip—request",
-    "budgets, failure-mode analysis, alerting on silent model failures, and",
-    "health-gated deployment.",
+    "I build backend workflows and reliability tooling for the Apple TV team through INSPYR Solutions.",
+    "I also built a 20-node LangGraph grading pipeline serving live traffic on GCE.",
+    "My work spans Python and Node.js APIs, agent orchestration, and retrieval pipelines."
   ].join(" "),
   avatarUrl: "/me.jpg",
   skills: [
@@ -88,26 +80,18 @@ export const DATA = {
 
   work: [
     {
-      company: "Apple",
-      href: "https://www.apple.com/",
-      badges: [],
+      company: "Apple TV",
+      href: "https://www.apple.com/apple-tv/",
+      badges: ["Contract via INSPYR Solutions"],
       location: "Sunnyvale, CA",
-      title: "Lead Fullstack Developer",
+      title: "Lead Full Stack Developer",
       logoUrl: "/apple.png",
-      start: "Jan 2026",
+      start: "2026",
       end: "Present",
       description: [
-        "Lead full-stack development of an internal enterprise workflow platform",
-        "on Node.js services with a Vue 3 frontend, covering structured",
-        "submissions, storage, editing, and process monitoring. Built responsive",
-        "multi-field form flows that keep conditional fields, validation, and",
-        "submission state consistent as a request moves through review. Maintain",
-        "the admin configuration database and deliver Retool admin and scheduling",
-        "pages so managers can make routine changes without engineering",
-        "involvement.",
-        "Partnered with the Tech Lead to design and roll out the engineering",
-        "team's Claude Code agentic development workflow, and remediate security",
-        "findings using internal tooling."
+        "Embedded with the Apple TV team through INSPYR Solutions, building internal software for request routing, data synchronization, search, and reporting.",
+        "I automated request assignment and added validation and previews so operators could review data changes before applying them.",
+        "I also strengthened backend reliability with isolated unit tests, CI lint rules, and checks that surface differences between API routes and their documentation."
       ].join(" "),
     },
     {
